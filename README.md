@@ -15,7 +15,7 @@ A modern, responsive Single Page Application (SPA) built with React and Vite for
 - **State Management**: Efficient state handling with React hooks (`useState`)
 - **Event Handling**: Seamless form submissions and search interactions
 - **Prop Passing**: Clear, unidirectional data flow through component hierarchy
-- **Accessibility**: ARIA labels and semantic HTML for screen reader support
+- **Accessibility**: Semantic HTML for screen reader support
 
 ## 📋 Requirements Met
 
@@ -121,4 +121,4 @@ This project is open source and available for educational purposes.
 **Built with React + Vite for high performance and rapid development.**
 
 ## Author
-sharon bochaberi 2026
+Sharon Bochaberi 2026
